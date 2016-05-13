@@ -12,3 +12,4 @@ var iPhone = function(){
     this.color = "black";
 };
 ```
+Trying to access an object's attribute that does not exist returns undefined.
