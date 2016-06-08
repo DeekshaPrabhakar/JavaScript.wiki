@@ -50,12 +50,29 @@ console.log(school):// ”Stanford”
 **Octal Numbers**
 starts with 0
 ````javascript
-var n = 0377;
+var oct = 0377;
 ````
 
 **Hexadecimal Numbers**
 starts with 0x
 ````javascript
-var n = 0xff;
+var hex = 0xff;
 ````
 
+**Exponents**
+
+````javascript
+var exp = 1e1; //10
+var exp1 = 1e+1;//10
+var exp2 = 1e-1;//0.1
+````
+
+**Special values**
+Infinity, -Infinity, NaN
+````javascript
+var pos = Infinity;
+var neg = -Infinity;
+var i = NaN;
+````
+
+**undefined vs null**
