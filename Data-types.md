@@ -45,3 +45,18 @@ school.name  =  “Stanford”;
 console.log(mySchool);// “Stanford”
 console.log(school):// ”Stanford”
 ````
+
+### Number Representation
+
+**Octal Numbers**
+starts with 0
+````javascript
+var n = 0377;
+````
+
+**Hexadecimal Numbers**
+starts with 0x
+````javascript
+var n = 0xff;
+````
+
