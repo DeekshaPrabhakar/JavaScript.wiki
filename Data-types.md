@@ -1,4 +1,3 @@
-# Data Types
 Six primitive data types:
 + number
 + string
