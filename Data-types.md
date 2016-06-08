@@ -1,0 +1,47 @@
+# Data Types
+Six primitive data types:
++ number
++ string
++ boolean
++ null
++ undefined
++ symbol (ECMAScript 2015)  
+
+And one reference data type: 
++ object
+
+## Primitive vs Reference Type
+
+### Primitive Type:
++ Are value types i.e., value stored directly on the variable
++ Data is stored on#  stack
++ Are values and do not have properties or methods 
++ Immutable : data cannot be changed
+
+### Reference Type:
+Are reference types i.e., value stored  as reference i.e in the variable location is a pointer to a memory location where value is stored.
+Objects stored on heap
+Can have properties and/or methods
+Property can be another object or a primitive
+Mutable : data can be changed
+
+##Mutable vs Immutable
+
+### Immutable : data cannot be changed
+
+````javascript
+var school = “Harvard”;
+var mySchool = school;
+school  =  “Stanford”;
+console.log(mySchool);// “Harvard”
+console.log(school):// ”Stanford”
+````
+### Mutable : data can be changed
+
+````javascript
+var school = {name: “Harvard”};
+var mySchool = school;
+school.name  =  “Stanford”;
+console.log(mySchool);// “Stanford”
+console.log(school):// ”Stanford”
+````
