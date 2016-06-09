@@ -76,3 +76,8 @@ var i = NaN;
 ````
 
 **undefined vs null**
+
+**Logical operator precedence**
+1. ! - NOT
+2. && - AND
+3. || - OR
