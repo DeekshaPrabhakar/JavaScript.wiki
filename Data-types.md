@@ -95,3 +95,21 @@ Except the six below, all other values are truthy
 - 0
 - NaN
 - false
+
+#### Equality and Non-Equality Comparison 
+
+**== vs === and != vs !==**
+
+== and != Type conversion is done before comparison
+
+````javascript
+8 == '8';// true
+8 != '8';// false
+````
+
+=== and !== Comparison is done without type conversions 
+
+````javascript
+8 == '8';// return false since '8' is of type string and 8 is of type number
+8 !== '8';// true
+````
