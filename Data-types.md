@@ -96,7 +96,7 @@ Except the six below, all other values are truthy
 - NaN
 - false
 
-#### Equality and Non-Equality Comparison 
+#### Equality and Non-Equality Operators 
 
 **== vs === and != vs !==**
 
