@@ -25,3 +25,19 @@ console.log(today);//logs undefined since variable is not defined yet
 dayOfMonth();
 console.log(today);//logs "Tuesday" and today is a global variable
 ````
+
+Functions are data
+````javascript
+function welcome(){
+    console.log("Hello world!");
+}
+````
+
+**Function literal notation**
+````javascript
+var welcome = function(){
+    console.log("Hello world!");
+}
+````
+
+###Anonymous Functions
