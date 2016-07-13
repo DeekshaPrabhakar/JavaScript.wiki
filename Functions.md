@@ -26,10 +26,22 @@ dayOfMonth();
 console.log(today);//logs "Tuesday" and today is a global variable
 ````
 
-Functions are data
+Functions are data and can be passed as parameters to another function.
 ````javascript
 function welcome(){
     console.log("Hello world!");
+}
+
+function one(){
+    return 1;
+}
+
+function two(){
+    return 2;
+}
+
+function add(one, two) {
+   return one() + two();
 }
 ````
 
@@ -41,3 +53,15 @@ var welcome = function(){
 ````
 
 ###Anonymous Functions
+    Are functions without a name and it's uses are as:
+- **callback functions** and 
+- **self-invoking functions**
+
+````javascript
+function(){
+    console.log("I am an anonymous function");
+}
+````
+
+###Callback function
+   Is when a function is passed as an argument to another function.
