@@ -89,3 +89,16 @@ canVote(12); //returns "canVote is not defined"
 
 ````
 
+**Functions can return functions**
+
+````javascript
+function greeting(pObj){
+    return function(){ 
+        console.log("Hello " +  pObj.Name);
+    };
+}
+
+greeting({"Name" : "Siri" }); //returns "Hello Siri"
+
+
+````
