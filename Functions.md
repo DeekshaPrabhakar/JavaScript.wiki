@@ -26,25 +26,6 @@ dayOfMonth();
 console.log(today);//logs "Tuesday" and today is a global variable
 ````
 
-Functions are data and can be passed as parameters to another function.
-````javascript
-function welcome(){
-    console.log("Hello world!");
-}
-
-function one(){
-    return 1;
-}
-
-function two(){
-    return 2;
-}
-
-function add(one, two) {
-   return one() + two();
-}
-````
-
 **Function literal notation**
 ````javascript
 var welcome = function(){
@@ -64,4 +45,47 @@ function(){
 ````
 
 ###Callback function
-   Is when a function is passed as an argument to another function.
+   
+Functions are data and can be passed as parameters to another function.
+````javascript
+function welcome(){
+    console.log("Hello world!");
+}
+
+function one(){
+    return 1;
+}
+
+function two(){
+    return 2;
+}
+
+function add(one, two) {
+   return one() + two();
+}
+````
+
+###Self-invoking functions
+Are anonymous functions that are defined and executed right away. Best suited for initialization or one time tasks.
+````javascript
+(function(){
+    console.log("Hello, there.");
+})();
+````
+
+###Inner/Private Functions:
+Are functions defined inside other functions to achieve encapsulation and keep global namespace clean by avoiding name collisions
+````javascript
+function person(pObj){
+    var canVote = function(age){ //private function
+        return age >=18 ;
+    };
+    var str = canVote(pObj.Age) ? pObj.Name + " can vote" : pObj.Name + " cannot vote";
+    return str;
+}
+
+person({"Name" : "Siri" , "Age" : 16 }); //returns "Siri cannot vote"
+canVote(12); //returns "canVote is not defined"
+
+````
+
