@@ -3,7 +3,10 @@
 ```javascript
 var iPhone = {
     version: "5",
-    color: "black"
+    color: "black",//property
+    ring: function(){//method
+        alert("Tring Tring, Tring Tring");
+    }
 }
 ```
 "Constructor" method
@@ -11,6 +14,9 @@ var iPhone = {
 var iPhone = function(){
     this.version = "5";
     this.color = "black";
+    this.siri = function(){
+        alert("Hello, how can I help you");
+    };
 };
 ```
 Trying to access an object's attribute that does not exist returns undefined.
