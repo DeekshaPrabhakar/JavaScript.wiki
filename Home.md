@@ -1,6 +1,6 @@
 Welcome to my JavaScript wiki!
 
-As I'm learning concepts, I'm adding here short notes so instead of going through multiple websites learning stuff or read a whole book, a quick summary is available here.
+As I'm learning concepts, I'm adding notes here to find everything in one place.
 
 - [Data Types](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Data-types)
 - [Arrays](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Arrays)
