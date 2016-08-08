@@ -1,0 +1,1 @@
+- behaves differently in strict and non-strict mode.
