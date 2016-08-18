@@ -18,11 +18,11 @@ And one reference data type:
 + Immutable : data cannot be changed
 
 ### Reference Type:
-Are reference types i.e., value stored  as reference i.e in the variable location is a pointer to a memory location where value is stored.
-Objects stored on heap
-Can have properties and/or methods
-Property can be another object or a primitive
-Mutable : data can be changed
++ Value stored  as reference i.e in the variable location is a pointer to a memory location where value is stored.
++ Objects stored on heap
++ Can have properties and/or methods
++ Property can be another object or a primitive
++ Mutable : data can be changed
 
 ##Mutable vs Immutable
 
