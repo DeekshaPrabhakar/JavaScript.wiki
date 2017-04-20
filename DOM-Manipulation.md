@@ -18,7 +18,7 @@ Milestones done from <a href="https://www.thinkful.com/projects/manipulating-the
   </html>
 ```
 
-##Milestone 1: Selecting elements by tag, ID or class name
+## Milestone 1: Selecting elements by tag, ID or class name
 
 ```javascript
 //select the h1, #content and .notes elements in the document provided above
@@ -29,7 +29,7 @@ var headerEl = document.getElementsByTagName("header")[0];
 var pElColl = document.getElementsByTagName("p");
 ```
 
-##Milestone 2: Manipulating element attributes
+## Milestone 2: Manipulating element attributes
 
 ```javascript
 //add an ID to one of the elements that doesn't have one already
@@ -55,7 +55,7 @@ Array.prototype.forEach.call(childNodes, function(child){
 });
 ```
 
-##Milestone 3: Adding some style
+## Milestone 3: Adding some style
 
 ```javascript
 contentEl.style.margin = "0 auto";
@@ -70,7 +70,7 @@ Array.prototype.forEach.call(pElColl, function(paragraph){
 });
 ```
 
-##Milestone 4: Creating elements
+## Milestone 4: Creating elements
 
 ```javascript
 //Creating elements
