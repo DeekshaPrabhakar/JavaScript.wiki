@@ -1,6 +1,6 @@
 Always returns a value (default is undefined)
 
-###Pre-defined Functions
+### Pre-defined Functions
 
 - **parseInt**
 - **parseFloat**
@@ -11,7 +11,7 @@ Always returns a value (default is undefined)
 - **eval**
 - **alert**
 
-###Scope of Variables
+### Scope of Variables
 
 Variables are defined in function scope not block scope.
 
@@ -33,7 +33,7 @@ var welcome = function(){
 }
 ````
 
-###Anonymous Functions
+### Anonymous Functions
     Are functions without a name and it's uses are as:
 - **callback functions** and 
 - **self-invoking functions**
@@ -44,7 +44,7 @@ function(){
 }
 ````
 
-###Callback function
+### Callback function
    
 Functions are data and can be passed as parameters to another function.
 ````javascript
@@ -65,7 +65,7 @@ function add(one, two) {
 }
 ````
 
-###Self-invoking functions
+### Self-invoking functions
 Are anonymous functions that are defined and executed right away. Best suited for initialization or one time tasks.
 ````javascript
 (function(){
@@ -73,7 +73,7 @@ Are anonymous functions that are defined and executed right away. Best suited fo
 })();
 ````
 
-###Inner/Private Functions:
+### Inner/Private Functions:
 Are functions defined inside other functions to achieve encapsulation and keep global namespace clean by avoiding name collisions
 ````javascript
 function person(pObj){
