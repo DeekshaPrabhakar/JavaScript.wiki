@@ -24,7 +24,7 @@ And one reference data type:
 + Property can be another object or a primitive
 + Mutable : data can be changed
 
-##Mutable vs Immutable
+## Mutable vs Immutable
 
 ### Immutable : data cannot be changed
 
@@ -67,7 +67,7 @@ var exp1 = 1e+1;//10
 var exp2 = 1e-1;//0.1
 ````
 
-####Special values
+### Special values
 Infinity, -Infinity, NaN
 ````javascript
 var pos = Infinity;
@@ -75,18 +75,18 @@ var neg = -Infinity;
 var i = NaN;
 ````
 
-####undefined vs null   
+### undefined vs null   
 
 undefined - Undeclared or uninitialized variable. Cannot be assigned in code.   
 null - typeof null is "object". Can be assigned in code.
 
-####Logical operator precedence
+### Logical operator precedence
 
     1) ! - NOT
     2) && - AND
     3) || - OR
 
-####Truthy vs Falsy
+#### Truthy vs Falsy
 
 Except the six below, all other values are truthy
 - "" (Empty string)
