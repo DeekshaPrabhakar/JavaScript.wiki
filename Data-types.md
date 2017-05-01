@@ -13,7 +13,7 @@ And one reference data type:
 
 ### Primitive Type:
 + Are value types i.e., value stored directly on the variable
-+ Data is stored on#  stack
++ Data is stored on stack
 + Are values and do not have properties or methods 
 + Immutable : data cannot be changed
 
@@ -87,12 +87,14 @@ null - typeof null is "object". Can be assigned in code.
     3) || - OR
 
 #### Truthy vs Falsy
+When a non-boolean value is coerced, it will become true or false.
 
-Except the six below, all other values are truthy
+Except the seven below, all other values are truthy
 - "" (Empty string)
 - null
 - undefined
 - 0
+- -0
 - NaN
 - false
 
