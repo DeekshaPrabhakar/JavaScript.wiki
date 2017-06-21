@@ -42,4 +42,4 @@ var buttterFlyClicker = {
 };
 ```
 
-Here the instructor pointed out about the bug that we can come across with respect to closures.
+Here the instructor pointed out a bug that we can come across with respect to closures.
