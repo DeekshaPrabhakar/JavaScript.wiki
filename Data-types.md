@@ -112,6 +112,6 @@ Except the seven below, all other values are truthy
 === and !== Comparison is done without type conversions 
 
 ````javascript
-8 == '8';// return false since '8' is of type string and 8 is of type number
+8 === '8';// return false since '8' is of type string and 8 is of type number
 8 !== '8';// true
 ````
