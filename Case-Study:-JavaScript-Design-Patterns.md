@@ -43,3 +43,36 @@ var buttterFlyClicker = {
 ```
 
 Here the instructor pointed out a bug that we can come across with respect to closures.
+
+Let's say you have an array of elements and you are looping through them and want to alert the number when that number element is clicked
+
+```javascript
+var nums = [1,2,3];
+
+for (var i = 0; i < nums.length; i++) {
+    var num = nums[i];    
+    var elem = document.createElement('div');
+    elem.textContent = num;
+   
+    elem.addEventListener('click', function() {
+        alert(num);
+    });    
+    document.body.appendChild(elem);
+};
+```
+We might expect to see 1, 2 and 3 alerted but we get the last number 3 all the time we click.
+
+This is because the value of **num** keeps changing in the for loop but the event handler function is executed when the element is clicked by which num would have been set to last element 3.
+
+The fix involves use of **closures**. We can create an inner scope to hold the value of num at the exact time the event handler is added.
+
+```javascript
+elem.addEventListener('click', (function(numCopy) {
+    return function() {
+        alert(numCopy)
+    };
+})(num));
+```
+The outer function is immediately invoked by passing num into numCopy, so evn if num changes numCopy won't be affected.
+
+Next step the requirements changed again, this time to have a list of cats and clicking on any to update the display area with the selected cat. At this point my code was not working, nor scalable, nor readable and involved hacks.
