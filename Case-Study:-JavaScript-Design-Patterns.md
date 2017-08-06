@@ -73,6 +73,13 @@ elem.addEventListener('click', (function(numCopy) {
     };
 })(num));
 ```
-The outer function is immediately invoked by passing num into numCopy, so evn if num changes numCopy won't be affected.
+The outer function is immediately invoked by passing num into numCopy, so even if num changes numCopy won't be affected.
 
 Next step the requirements changed again, this time to have a list of cats and clicking on any to update the display area with the selected cat. At this point my code was not working, nor scalable, nor readable and involved hacks.
+
+i need to learn better organizational techniques so my applications are stable and bug-free, cleanly written and they scale well and are extensible.
+
+Spaghetti code is easily avoidable once we know how to avoid it. The problem is things get really messy when you connect things together. And an application is ultimately all about connecting pieces of code to each other. But if we connect all the pieces to all the other pieces, suddenly you can't move anything around anymore. 
+
+**Separation of Concerns:**
+
