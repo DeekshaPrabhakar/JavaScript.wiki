@@ -75,9 +75,9 @@ elem.addEventListener('click', (function(numCopy) {
 ```
 The outer function is immediately invoked by passing num into numCopy, so even if num changes numCopy won't be affected.
 
-Next step the requirements changed again, this time to have a list of cats and clicking on any to update the display area with the selected cat. At this point my code was working but not scalable/readable and involved inline event listeners.
+Next step the requirements changed again, this time to have a list of cats and clicking on any to update the display area with the selected cat. At this point [my code](https://github.com/DeekshaPrabhakar/JavaScript/blob/master/ButterflyClickerPremium.html) was working but not scalable/readable, involved inline event listeners and not meeting industry standards.
 
-I needed to learn better organizational techniques so my applications are stable and bug-free, cleanly written and they scale well and are extensible.
+I needed to learn better organizational techniques so my applications are stable, bug-free, cleanly written and they scale well and are extensible.
 
 Spaghetti code is easily avoidable once we know how to avoid it. The problem is things get really messy when you connect things together. And an application is ultimately all about connecting pieces of code to each other. But if we connect all the pieces to all the other pieces, suddenly you can't move anything around anymore. 
 
@@ -92,6 +92,29 @@ This is all the stuff user see and interacts with includes DOM elements, input e
 
 **Controller**:
 Connects Model and View. Controller provides the separation of concerns that is needed when we're building applications. This holds things together but also keeps them separate enough to allow changes in individual pieces without disturbing the rest i.e., view can be changed without disturbing the model or we can change the way we store data in the model without disturbing the view.
+
+At this point we started with this [pizza repository code](https://github.com/udacity/ud989-pizzamvo) to learn separation on concerns. 
+
+Using this I attempted to redo my butterfly clicker code and will be noting each point.
+
+### `<meta charset="utf-8">`
+The editors generally plug this in and we kind of know what it is but can't really tell the proper definition. This meta tag specifies what character set is your website written with.
+
+**Definition of UTF-8:**
+    UTF-8 (U from Universal Character Set + Transformation Format—8-bit) is a character encoding capable of encoding all possible characters (called code points) in Unicode. The encoding is variable-length and uses 8-bit code units.
+
+### `<meta name="viewport" content="width=device-width, initial-scale=1">`
+ This is used to make your site responsive i.e., the browser will (probably) render the width of the page at the width of its own screen. So if that screen is 320px wide, the browser window will be 320px wide, rather than way zoomed out and showing 960px (or whatever that device does by default, in lieu of a responsive meta tag).
+
+### JavaScript Templating
+
+
+### Acknowledgements
+1. [JavaScript Design Patterns - Udacity](https://classroom.udacity.com/courses/ud989)
+2. [Responsive](https://css-tricks.com/snippets/html/responsive-meta-tag/)
+3. [View port](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+4. [meta tag](https://stackoverflow.com/questions/29869743/what-is-meta-charset-utf-8)
+5. [JavaScript Template](https://jonsuh.com/blog/javascript-templating-without-a-library/)
 
 
 
