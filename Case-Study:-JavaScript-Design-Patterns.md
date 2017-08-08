@@ -75,11 +75,23 @@ elem.addEventListener('click', (function(numCopy) {
 ```
 The outer function is immediately invoked by passing num into numCopy, so even if num changes numCopy won't be affected.
 
-Next step the requirements changed again, this time to have a list of cats and clicking on any to update the display area with the selected cat. At this point my code was not working, nor scalable, nor readable and involved hacks.
+Next step the requirements changed again, this time to have a list of cats and clicking on any to update the display area with the selected cat. At this point my code was working but not scalable/readable and involved inline event listeners.
 
-i need to learn better organizational techniques so my applications are stable and bug-free, cleanly written and they scale well and are extensible.
+I needed to learn better organizational techniques so my applications are stable and bug-free, cleanly written and they scale well and are extensible.
 
 Spaghetti code is easily avoidable once we know how to avoid it. The problem is things get really messy when you connect things together. And an application is ultimately all about connecting pieces of code to each other. But if we connect all the pieces to all the other pieces, suddenly you can't move anything around anymore. 
 
-**Separation of Concerns:**
+## Separation of Concerns:
+We can separate our code into fundamentally different pieces. No matter how the size of the application, programmers like to organize everything into buckets: Model, View and Controller
+
+**Model**: 
+All the data is stored here which includes data from the server and from the user.
+
+**View**: 
+This is all the stuff user see and interacts with includes DOM elements, input elements, buttons and images. This is user's interface to the application both for giving and ready data. 
+
+**Controller**:
+Connects Model and View. Controller provides the separation of concerns that is needed when we're building applications. This holds things together but also keeps them separate enough to allow changes in individual pieces without disturbing the rest i.e., view can be changed without disturbing the model or we can change the way we store data in the model without disturbing the view.
+
+
 
