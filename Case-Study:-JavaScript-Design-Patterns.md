@@ -107,6 +107,12 @@ The editors generally plug this in and we kind of know what it is but can't real
  This is used to make your site responsive i.e., the browser will (probably) render the width of the page at the width of its own screen. So if that screen is 320px wide, the browser window will be 320px wide, rather than way zoomed out and showing 960px (or whatever that device does by default, in lieu of a responsive meta tag).
 
 ### JavaScript Templating
+is useful when you have dynamic content but don't have server-side templating available.
+
+It also arguably minimize the amount of data returned to the client (ex. data as an object or JSON instead of the entire markup) making sites faster and servers more responsive by lowering bandwidth and load.
+
+
+
 
 
 ### Acknowledgements
