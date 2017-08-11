@@ -1,0 +1,1 @@
+When asked give an example of recently designed system with interface and other details, you need to have one solid example that let's others know you are a sound designer too. I will note down my example here
