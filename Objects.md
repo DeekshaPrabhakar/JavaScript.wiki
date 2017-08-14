@@ -1,4 +1,4 @@
-##Creating objects
+## Creating objects
 "Literal" method
 ```javascript
 var iPhone = {
