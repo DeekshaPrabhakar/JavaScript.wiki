@@ -17,4 +17,15 @@ All variables in JavaScript are initially set to undefined.
 
 Values are assigned in the next phase which is the **execution phase.**
 
+```javascript
+console.log(greet()); // "Hello"
+console.log(name);// undefined instead of throwing error
+
+var name = "Deeksha";
+
+function greet(){
+    return "Hello";
+}
+
+```
 
