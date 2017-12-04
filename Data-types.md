@@ -1,13 +1,28 @@
-Six primitive data types:
-+ number
-+ string
-+ boolean
-+ null
-+ undefined
-+ symbol (ECMAScript 2015)  
+# Dynamic typing
+Engine figures out the data type during execution.
+
+JavaScript is dynamically typed. There is no keyword to tell the engine what you intend to hold. You can hold boolean, string or numeric type. It figures out on the fly.
+
+## Primitive type
+is something that holds a single value that is not an object
+
+# Six primitive data types
+The type of data you can store in a variable
+
++ **undefined**
+    - code has never set the value. Used by engine to describe lack of existence
++ **null**
+    - you can use to describe lack of existence.
++ **boolean**
+    - true or false
++ **number**
+    - floating point (always have decimals)
++ **string**
+    - "" or '' can be used to describe strings
++ **symbol** (ECMAScript 2015/ ES 6)  
 
 And one reference data type: 
-+ object
++ **object**
 
 ## Primitive vs Reference Type
 
