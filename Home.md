@@ -9,6 +9,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [Global Environment & Global Execution Context](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Global-Environment-&-Global-Execution-Context)
 - [Execution Context: Creation & Hoisting](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Execution-Context:-Creation-&-Hoisting)
 - [undefined](https://github.com/DeekshaPrabhakar/JavaScript/wiki/undefined)
+- [Key Points](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Key-points)
 - [Closures](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Closures)
 
 # Intermediate
