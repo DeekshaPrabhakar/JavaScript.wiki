@@ -10,3 +10,27 @@ JavaScript is single threaded, synchronous execution in its behavior.
 Every time a function is called a new execution context is created for that function. The this variable is created for that function. The variables and functions are created in the creation phase within that execution context. And then the code is executed line by line.
 
 Every time a function is invoked, even if it's calling itself, a new execution context is created and put on top of the execution stack, and once it finishes running is popped off the stack. And what is on top of the execution stack is what is currently running, line by line, synchronously.
+
+# Asynchronous
+more than one at a time. 
+
+Click events, callback when action complete, ajax requests etc.. Since JavaScript is synchronous how does it handle all this?
+
+When we talk about JavaScript, the JavaScript engine itself, it exists with other things in the browser like the rendering engine responsible to render content on page or the HTTP request module that goes out and gets requested data that are all the elements running in the browser. JavaScript engine has hooks to these modules to get available functionality. While all these are running asynchronously inside the browser, what's happening inside the JavaScript engine is synchronous.
+
+# Event Queue
+Full of events that are happening. If event on browser needs to be notified to JavaScript engine, that's put on the event queue like button click, http request etc.. 
+
+When the execution stack is empty, JavaScript periodically looks at the event queue. If an event is present, it looks if handler exists and if it does it invokes the function which then create a new execution context and places itself on the execution stack. Once done, its popped off and then event queue is checked and so on.
+
+**The event queue won't be processed until the execution stack is empty.** That means long running functions can actually interrupt events being handled.
+
+So it isn't really asynchronous. Browser is putting events in event queue, but the code is still being run line by line.
+
+
+
+
+
+
+
+
