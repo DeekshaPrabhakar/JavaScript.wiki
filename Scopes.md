@@ -19,6 +19,8 @@ var greeting = function(){
 ## Scope Chain
 Nested functions have access to it's scope and it's parent's scope. This scope chain can go as deep as possible.
 
+Scope means where can I access a variable. Chain is all the outer environment references that it has access to. So when a variable's value is not available in the current scope, it goes to the outer scope deep until global.
+
 ## Execution Context:
 When a program runs, it builds up storage systems for holding the variables and their values. These in-memory scope structures are called execution contexts.
 
