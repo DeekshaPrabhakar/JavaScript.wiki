@@ -1,7 +1,7 @@
-# Single Threaded:
+# Single Threaded
 One command is being executed at a time.
 
-# Synchronous Execution:
+# Synchronous Execution
 One at a time and in order that it appears.
 
 JavaScript is single threaded, synchronous execution in its behavior.
