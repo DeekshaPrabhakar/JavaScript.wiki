@@ -113,20 +113,33 @@ Except the seven below, all other values are truthy
 - NaN
 - false
 
+## Coercion
+Converting a value from one type to another.
+
 #### Equality and Non-Equality Operators 
 
 **== vs === and != vs !==**
 
-== and != Type conversion is done before comparison
+== and != Type coercion is done before comparison
 
 ````javascript
 8 == '8';// true
 8 != '8';// false
 ````
 
-=== and !== Comparison is done without type conversions 
+=== and !== Comparison is done without type coercion 
 
 ````javascript
 8 === '8';// return false since '8' is of type string and 8 is of type number
 8 !== '8';// true
 ````
+
+Operators are functions.
+
+## Default values
+
+```javascript
+var name;
+var greetName = name || "Deeksha"; //name is undefined, so Deeksha will be set as the default value
+```
+
