@@ -1,4 +1,34 @@
-<b>JSON</b> is just a way of grouping/representing data so that it can be retrieved easily.
+**JSON** is just a way of grouping/representing data so that it can be retrieved easily.
+
+Previously data was being sent using many formats, most common being xml. So to send a person object it would be something like this:
+```xml
+<person>
+   <firstname>Deeksha</firstname>
+   <lastname>Prabhakar</lastname>
+</person>
+```
+If you had to send 10 person objects, it would be a waste of bandwidth with characters for the opening and closing tags. 
+Hence came JSON.
+
+**JSON is inspired from the JavaScript's object literal notation**. It's just a string of data and looks like object literal syntax except for some differences:
+- JSON property names should be strings
+- JSON doesn't let you put functions as values
+
+Since its so similar to JavaScript and it can understand it so easily, it comes with built-in methods to convert between the two.
+- **JSON.stringify**(object): converts the object to a JSON string.
+- **JSON.parse**(string): converts the string to a JavaScript object.
+
+```javascript
+var person = {
+   firstName: "Deeksha",
+   lastName: "Prabhakar"
+};
+console.log(JSON.stringify(person));//{"firstName":"Deeksha","lastName":"Prabhakar"}
+
+var personJSON = '{"firstName":"Deeksha","lastName":"Prabhakar"}';
+console.log(JSON.parse(personJSON));//javascript object {firstName: "Deeksha", lastName: "Prabhakar"}
+
+```
 
 Most of the time JSON is built on the server side and the data represented in a JSON format is returned in your AJAX request which is then parsed and displayed accordingly on the browser (client-side).
 
