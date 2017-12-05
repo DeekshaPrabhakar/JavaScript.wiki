@@ -1,4 +1,25 @@
+# In JavaScript, functions are objects.
+
+## First class functions
+Everything that can be done with other types can be done with functions like assign them to variables, pass them as arguments, create them on the fly etc...
+
 Always returns a value (default is undefined)
+
+Function is a special type of object since it has all the features of a normal object and some other special properties. 
+
+Function can be modeled as having 2 properties
+- name : which is optional, without name functions are called anonymous
+- code: all the text of code that's written
+And the code property is invocable.
+
+Since functions are objects you can attach properties and methods to it.
+```javascript
+function iPhone(){
+   console.log("wow");
+}
+iPhone.version= "10";
+console.log(iPhone.version);//10
+```
 
 ### Pre-defined Functions
 
