@@ -66,7 +66,7 @@ This happens coz anonymousiPhone is a variable and during execution context crea
 
 **So function expressions are not hoisted.**
 
-A function is an object and using function expression we can create a function object on the fly and passed it as arguments.
+A function is an object and using function expression we can create a function object on the fly and passed it as arguments. This is possible because of first class functions.
 
 ```javascript
 function greet(pObj){
