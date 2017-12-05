@@ -11,6 +11,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [undefined](https://github.com/DeekshaPrabhakar/JavaScript/wiki/undefined)
 - [Key Points](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Key-points)
 - [Objects](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Objects)
+- [JSON](https://github.com/DeekshaPrabhakar/JavaScript/wiki/JavaScript-Object-Notation-(JSON))
 
 
 # Intermediate
