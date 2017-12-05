@@ -10,10 +10,12 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [Execution Context: Creation & Hoisting](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Execution-Context:-Creation-&-Hoisting)
 - [undefined](https://github.com/DeekshaPrabhakar/JavaScript/wiki/undefined)
 - [Key Points](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Key-points)
-- [Closures](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Closures)
+- [Objects](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Objects)
+
 
 # Intermediate
 
+- [Closures](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Closures)
 - [The "this" keyword](https://github.com/DeekshaPrabhakar/JavaScript/wiki/The-%22this%22-keyword)
 - [Prototype-Chains](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Prototype-Chains)
 
