@@ -21,6 +21,62 @@ iPhone.version= "10";
 console.log(iPhone.version);//10
 ```
 
+## Function Expression
+Code that results in a value. It doesn't have to save to a variable.
+```javascript
+console.log(1 + 2);// 1+ 2 is an expression
+var a = 1;// a = 1 is an expression too
+var anonymousiPhone = function(){ 
+   console.log("wow");
+}
+//For the anonymous function a new function object is created and 
+//returned to which anonymousiPhone is pointing to. So its an expression.
+```
+
+## Function Statement
+Code that does not return a value and does some work.
+```javascript
+var a;
+if(a === 3) // this is a statement
+function iPhone(){ // is an statement coz it doesn't return anything
+   console.log("wow");
+}
+```
+
+### Fact check
+
+```javascript
+iPhone();
+
+function iPhone(){ 
+   console.log("wow");//"wow" is logged
+}
+```
+This works fine coz during execution context creation phase, function in its entirety is hoisted, so you can call it before the function definition.
+
+Now see this:
+```javascript
+anonymousiPhone();// gives Uncaught typeerror, anonymousiPhone is not a function
+
+var anonymousiPhone = function(){ 
+   console.log("wow");
+}
+```
+This happens coz anonymousiPhone is a variable and during execution context creation phase only variable memory space is created and set to undefined. 
+
+**So function expressions are not hoisted.**
+
+A function is an object and using function expression we can create a function object on the fly and passed it as arguments.
+
+```javascript
+function greet(pObj){
+    pObj();
+}
+greet(function(){ 
+   console.log("Hello");
+});
+```
+
 ### Pre-defined Functions
 
 - **parseInt**
@@ -45,13 +101,6 @@ function dayOfMonth(){
 console.log(today);//logs undefined since variable is not defined yet
 dayOfMonth();
 console.log(today);//logs "Tuesday" and today is a global variable
-````
-
-**Function literal notation**
-````javascript
-var welcome = function(){
-    console.log("Hello world!");
-}
 ````
 
 ### Anonymous Functions
