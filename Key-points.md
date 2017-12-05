@@ -27,6 +27,22 @@ When the execution stack is empty, JavaScript periodically looks at the event qu
 
 So it isn't really asynchronous. Browser is putting events in event queue, but the code is still being run line by line.
 
+# Namespace
+is a container for variables and functions. It's used to keep variables/functions with same names separate and also to not pollute the global space.
+
+```javascript
+var greeting = "Hii";
+var greeting = "Namaste";
+console.log(greeting); //will log "Namaste"
+```
+JavaScript doesn't have namespace but we can fake it with objects.
+
+```javascript
+var english = { greeting : "Hii" };
+var hindi = { greeting : "Namaste" };
+console.log(english.greeting);
+```
+Can go as deep with the objects.
 
 
 
