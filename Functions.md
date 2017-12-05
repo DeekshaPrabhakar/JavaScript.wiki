@@ -77,6 +77,9 @@ greet(function(){
 });
 ```
 
+### To Note:
+Since functions are objects, when passed as arguments its passed by reference. So any change you make to the function object will be reflected everywhere.
+
 ### Pre-defined Functions
 
 - **parseInt**
