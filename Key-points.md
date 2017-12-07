@@ -49,6 +49,8 @@ In object oriented languages like C#, Java etc., we can many functions of same n
 
 In JavaScript this cannot be done since functions are objects. 
 
+One pattern to achieve something similar is below.
+
 So instead of doing this
 
 ```javascript
@@ -92,7 +94,50 @@ greetInEnglish("Deeksha", "Prabhakar", "english");
 greetInHindi("Deeksha", "Prabhakar", "hindi");
 ```
 
+# Automatic Semicolon Insertion
 
+Semicolons are optional in core JavaScript. So the javascript engine tries to be helpful by automatically inserting semicolon after a carriage return. 
 
+This can be dangerous especially in the care of carriage return.
 
+It's better you always put the semicolon and not let JavaScript engine do it for you. Why let's see an example.
+
+```javascript
+function getPerson(){
+   return 
+   {
+      name: "Deeksha"
+   }
+}
+console.log(getPerson());//logs "undefined"
+```
+
+Here we get undefined instead of the object with name in it.
+
+This is because when the javascript engine saw a new line character (carriage return) after the return statement, it assumed its the end of the statement and inserted a semicolon, which indeed makes the function return.
+
+```javascript
+function getPerson(){
+   return;
+   {
+      name: "Deeksha"
+   }
+}
+console.log(getPerson());//logs "undefined"
+```
+
+To avoid this we should move the object literal start curly braces to the previous line
+
+```javascript
+function getPerson(){
+   return {
+      name: "Deeksha"
+   }
+}
+console.log(getPerson());//logs { name: "Deeksha" }
+```
+
+Here it sees a space and then curly brace, so it will not automatically insert semicolon.
+
+So it's best practice to always put your opening curly brace for any if, for, while etc. in the same line so you can avoid this behavior of javascript.
 
