@@ -44,7 +44,53 @@ console.log(english.greeting);
 ```
 Can go as deep with the objects.
 
+# Function Overloading
+In object oriented languages like C#, Java etc., we can many functions of same name with different number of arguments or arguments type. This will allow us to do different things depending on arguments and their type.
 
+In JavaScript this cannot be done since functions are objects. 
+
+So instead of doing this
+
+```javascript
+function greet(firstName, lastName, language){
+   language = language || "english";
+   if(language === "english"){
+      console.log("Hi " + firstName + " " + lastName;
+   }
+
+   if(language === "hindi"){
+      console.log("Namaste " + firstName + " " + lastName;
+   }
+}
+greet("Deeksha", "Prabhakar", "english");
+greet("Deeksha", "Prabhakar", "hindi");
+```
+
+we can do something like this
+
+```javascript
+function greet(firstName, lastName, language){
+   language = language || "english";
+   if(language === "english"){
+      console.log("Hi " + firstName + " " + lastName;
+   }
+
+   if(language === "hindi"){
+      console.log("Namaste " + firstName + " " + lastName;
+   }
+}
+
+function greetInEnglish(firstName, lastName){
+   greet(firstName, lastName, "english");
+}
+
+function greetInHindi(firstName, lastName){
+   greet(firstName, lastName, "hindi");
+}
+
+greetInEnglish("Deeksha", "Prabhakar", "english");
+greetInHindi("Deeksha", "Prabhakar", "hindi");
+```
 
 
 
