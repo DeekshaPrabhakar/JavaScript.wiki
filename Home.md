@@ -15,6 +15,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [Functions](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Functions)
 - ["this" keyword](https://github.com/DeekshaPrabhakar/JavaScript/wiki/%22this%22-keyword)
 - [Arrays](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Arrays)
+- ["arguments" keyword](https://github.com/DeekshaPrabhakar/JavaScript/wiki/%22arguments%22-keyword)
 
 # Intermediate
 
