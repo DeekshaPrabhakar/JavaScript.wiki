@@ -34,5 +34,44 @@ var greet = {
         this.text = "hi";
     }
 };
-greet.inEnglish();//
+greet.inEnglish();
+```
+
+Here "this" can be useful to access other properties (text) and methods on the same object that a particular method (inEnglish) lives on.
+
+#### Case 3
+A weird case.
+```javascript
+var greet = {
+    text: "hello",
+    inEnglish: function(){// isEnglish variable has an anonymous function attached to it
+        console.log(this);// points to greet object
+        var setGreeting = function(greeting) {
+           this.text = greeting;
+        }
+        setGreeting("Hi, how are you");
+        console.log(this);// points to the same greet object, the text remains unchanged
+    }
+};
+greet.inEnglish();
+```
+
+We would expect the setGreeting method would change the text property of the object in which it lives on here it is "greet" but instead "this" points to the global object. So JavaScript engine adds text to the global object. Many people believe the way JavaScript engine handles this case is wrong. 
+
+A workaround will be to save the reference to another variable like "self" and use it in all places where you would use this, so you can be sure its pointing to the correct object
+
+```javascript
+var greet = {
+    text: "hello",
+    inEnglish: function(){// isEnglish variable has an anonymous function attached to it
+        var self = this;
+        console.log(self);// points to greet object
+        var setGreeting = function(greeting) {
+           self.text = greeting;
+        }
+        setGreeting("Hi, how are you");
+        console.log(self);// points to the same greet object, the text remains unchanged
+    }
+};
+greet.inEnglish();
 ```
