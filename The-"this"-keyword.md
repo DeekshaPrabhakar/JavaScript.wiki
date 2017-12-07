@@ -40,7 +40,8 @@ greet.inEnglish();
 Here "this" can be useful to access other properties (text) and methods on the same object that a particular method (inEnglish) lives on.
 
 #### Case 3
-A weird case.
+When we have internal functions there is an issue.
+
 ```javascript
 var greet = {
     text: "hello",
@@ -67,7 +68,7 @@ var greet = {
         var self = this;
         console.log(self);// points to greet object
         var setGreeting = function(greeting) {
-           self.text = greeting;
+           self.text = greeting;//scope chain is used to resolve the value of self here
         }
         setGreeting("Hi, how are you");
         console.log(self);// points to the same greet object, the text remains unchanged
