@@ -14,6 +14,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [JSON](https://github.com/DeekshaPrabhakar/JavaScript/wiki/JSON---JavaScript-Object-Notation)
 - [Functions](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Functions)
 - ["this" keyword](https://github.com/DeekshaPrabhakar/JavaScript/wiki/%22this%22-keyword)
+- [Arrays](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Arrays)
 
 # Intermediate
 
