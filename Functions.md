@@ -106,17 +106,6 @@ dayOfMonth();
 console.log(today);//logs "Tuesday" and today is a global variable
 ````
 
-### Anonymous Functions
-    Are functions without a name and it's uses are as:
-- **callback functions** and 
-- **self-invoking functions**
-
-````javascript
-function(){
-    console.log("I am an anonymous function");
-}
-````
-
 ### Callback function
    
 Functions are data and can be passed as parameters to another function.
@@ -137,17 +126,60 @@ function add(one, two) {
    return one() + two();
 }
 ````
+### Anonymous Functions
+Are functions without a name and it's uses are as:
+- **callback functions** and 
+- **self-invoking functions**
 
-### Self-invoking functions
-Are anonymous functions that are defined and executed right away. Best suited for initialization or one time tasks.
+````javascript
+function(){
+    console.log("I am an anonymous function");
+}
+````
+
+### Immediately Invoked Function Expression (IIFE)
+Is invoking a function immediately after creating it. Best suited for initialization or one time tasks.
+
+````javascript
+var phone = function(){
+   return "iPhone X";
+}();
+
+console.log(phone);//log "iPhone X"
+```
+
+You cannot have just a function statement by itself
+
+````javascript
+function(){
+    console.log("Hello, there."); //Uncaught SyntaxError: Unexpected token
+}
+````
+
+The syntax parser sees the word function and expects a name. 
+
+If we need a function expression, we need to wrap this in brackets 
+
 ````javascript
 (function(){
     console.log("Hello, there.");
-})();
+});
 ````
+For IIFE we invoke it like so
+
+````javascript
+(function(){
+    console.log("Hello, there.");
+}());
+````
+
+JavaScript engine knows anything inside brackets() is an expression which returns a value and treats the inside function as an expression.
+
+The outer brackets() is only to trick the syntax parser to not throw an error
 
 ### Inner/Private Functions:
 Are functions defined inside other functions to achieve encapsulation and keep global namespace clean by avoiding name collisions
+
 ````javascript
 function person(pObj){
     var canVote = function(age){ //private function
