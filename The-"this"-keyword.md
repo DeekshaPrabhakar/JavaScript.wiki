@@ -1,5 +1,7 @@
 Whenever a function is invoked/run a new execution context is created. 
 
+Behaves differently in strict and non-strict mode.
+
 Each execution context has
 - an internal environment where all variables created inside that function lives
 - a reference to its outer environment which makes scope chain possible
@@ -21,4 +23,16 @@ var hi = function(){
 hi();
 ```
 
-- behaves differently in strict and non-strict mode.
+#### Case 2
+When its a method on an object, "**this**" becomes the object which contains the method.
+
+```javascript
+var greet = {
+    text: "hello",
+    inEnglish: function(){// isEnglish variable has an anonymous function attached to it
+        console.log(this);// points to greet object
+        this.text = "hi";
+    }
+};
+greet.inEnglish();//
+```
