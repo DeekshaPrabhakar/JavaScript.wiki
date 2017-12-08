@@ -41,6 +41,7 @@ always be the current value, not when the inner function was created. Here "i" i
 
 To fix this in ES5, current version of JavaScript, we need to have a separate execution context to hold i. So we can use IIFE 
 
+```javascript
 function test(){
    var arr = [];
    for(var i = 0; i < 3; i++) {
@@ -57,7 +58,7 @@ var t = test();
 t[0]();
 t[1]();
 t[2]();
-
+```
 
 To fix this, in ES6 we can use let which is block scoped.
 
@@ -82,6 +83,46 @@ t[2]();
 # Use of closures
 
 ## Function factories
+Instead of passing the same parameters, we can use closures to create functions that have some parameters by default.
 
 ```javascript
+function makeGreeting(language){
+   return function(firstName, lastName){
+      if(language === "english"){
+         console.log("Hi " + firstName + " " + lastName);
+      }
+
+      if(language === "hindi"){
+         console.log("Namaste " + firstName + " " + lastName);
+      }
+   }
+}
+var englishGreet = makeGreeting("english");
+var hindiGreet = makeGreeting("hindi");
+
+englishGreet("Deeksha", "Prabhakar");
+hindiGreet("Deeksha", "Prabhakar");
+
 ```
+
+## Callback
+A function passed to another function as argument which is then invoked in that other function to complete some kind of action. Mostly used after an asynchronous operation.
+
+```javascript
+function greetLater(){
+   var greeting = "Hiii";
+   
+   setTimeout(function(){
+      console.log(greeting);
+   }, 3000);    
+}
+greetLater();
+```
+
+Here we are using 
+- first class functions: function passed as a parameter to setTimeout function
+- function expression: creating function on the fly to pass it to the setTimeout function
+- closure: the inner function passed as a parameter to the setTimeout function still has access to the greeting variable even though greetLater function was called and finished executing because of closure
+
+
+
