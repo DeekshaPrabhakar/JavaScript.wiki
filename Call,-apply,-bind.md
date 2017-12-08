@@ -119,5 +119,5 @@ phone.whatModel.apply(applewatch);
 I want to use `whatModel` function of `phone` object on my `applewatch` object, so I borrowed the function.
 
 ## Function currying
-This has to do with the bind method which creates a copy
+Creating a copy of a function but with some preset parameters. This has to do with the bind method which creates a copy.
 
