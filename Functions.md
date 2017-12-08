@@ -175,7 +175,15 @@ For IIFE we invoke it like so
 
 JavaScript engine knows anything inside brackets() is an expression which returns a value and treats the inside function as an expression.
 
-The outer brackets() is only to trick the syntax parser to not throw an error
+The outer brackets() is only to trick the syntax parser to not throw an error.
+
+You can either invoke the function inside or outside. Both works
+
+````javascript
+(function(){
+    console.log("Hello, there.");
+})();
+````
 
 ### Inner/Private Functions:
 Are functions defined inside other functions to achieve encapsulation and keep global namespace clean by avoiding name collisions
