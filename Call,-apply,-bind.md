@@ -101,3 +101,23 @@ var logPhoneModel = function (phone1, phone2){
 }
 logPhoneModel.apply(phone, ["Deeksha's Phone"]);
 ```
+
+# Uses
+
+## Function borrowing
+Grab methods from other objects and use them as long as you have similar property names so that the method works.
+
+```javascript
+var applewatch = {
+    model: "3",
+    price: 299
+}
+
+phone.whatModel.apply(applewatch);
+```
+
+I want to use `whatModel` function of `phone` object on my `applewatch` object, so I borrowed the function.
+
+## Function currying
+This has to do with the bind method which creates a copy
+
