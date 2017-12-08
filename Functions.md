@@ -105,10 +105,9 @@ console.log(today);//logs undefined since variable is not defined yet
 dayOfMonth();
 console.log(today);//logs "Tuesday" and today is a global variable
 ````
+  
+**Functions are objects and can be passed as parameters to another function.**
 
-### Callback function
-   
-Functions are data and can be passed as parameters to another function.
 ````javascript
 function welcome(){
     console.log("Hello world!");
