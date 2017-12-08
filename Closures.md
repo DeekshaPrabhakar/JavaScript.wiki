@@ -106,7 +106,7 @@ hindiGreet("Deeksha", "Prabhakar");
 ```
 
 ## Callback
-A function passed to another function as argument which is then invoked in that other function to complete some kind of action. Mostly used after an asynchronous operation.
+A function passed to another function as argument to be invoked when the other function is finished executing.
 
 ```javascript
 function greetLater(){
@@ -123,6 +123,8 @@ Here we are using
 - first class functions: function passed as a parameter to setTimeout function
 - function expression: creating function on the fly to pass it to the setTimeout function
 - closure: the inner function passed as a parameter to the setTimeout function still has access to the greeting variable even though greetLater function was called and finished executing because of closure
+
+
 
 
 
