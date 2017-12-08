@@ -1,1 +1,0 @@
-are a mechanism for making objects that resemble other objects.
