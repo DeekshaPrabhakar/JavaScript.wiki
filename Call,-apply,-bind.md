@@ -83,4 +83,21 @@ logPhoneModel.call(phone, "Deeksha's Phone");
 ```
 
 # apply
+`apply` does the exact same thing as `call` but the arguments need to be passed as an array.
 
+```javascript
+var phone = {
+    model: "5s",
+    price: 499,
+    whatModel: function(){
+         var iam = "I am " + this.model;
+         return iam;
+    }
+}
+
+var logPhoneModel = function (phone1, phone2){
+    console.log(this.whatModel());//I am 5s
+    console.log("Args: " + phone1 + " " + phone2);//Deeksha's Phone undefined
+}
+logPhoneModel.apply(phone, ["Deeksha's Phone"]);
+```
