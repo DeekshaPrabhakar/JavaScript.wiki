@@ -38,7 +38,7 @@ var newphone = logPhoneModel.bind(phone);
 newphone();
 ```
 
-# Bind
+# bind
 The bind() method creates a copy of the function that it's called on and whatever object is passed to the bind method will be the what this variable points to by reference.
 
 Also arguments can be passed preceding the this value, which will be passed to the new function.
@@ -61,6 +61,26 @@ var newphone = logPhoneModel.bind(phone, "Deeksha's Phone");
 newphone();
 ```
 
-# Call
-Instead of invoking a function like `()` we can use `call` which also lets you decide what then `this` variable will be
+# call
+Instead of invoking a function like `()` we can use `call` which also lets you decide what then `this` variable will be. 
+Unlike `bind` method which creates a copy, `call` just assigns `this` variable to the object passed in and executes it. You can also pass arguments.
+
+```javascript
+var phone = {
+    model: "5s",
+    price: 499,
+    whatModel: function(){
+         var iam = "I am " + this.model;
+         return iam;
+    }
+}
+
+var logPhoneModel = function (phone1, phone2){
+    console.log(this.whatModel());//I am 5s
+    console.log("Args: " + phone1 + " " + phone2);//Deeksha's Phone undefined
+}
+logPhoneModel.call(phone, "Deeksha's Phone");
+```
+
+# apply
 
