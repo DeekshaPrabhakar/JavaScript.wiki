@@ -20,5 +20,6 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 # Intermediate
 
 - [Closures](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Closures)
+- [call apply bind](https://github.com/DeekshaPrabhakar/JavaScript/wiki/call-apply-bind)
 - [Prototype-Chains](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Prototype-Chains)
 
