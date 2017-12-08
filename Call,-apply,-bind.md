@@ -1,0 +1,66 @@
+When the execution context is created, the javascript engine creates a `this` variable and sets it. It'll be useful if we can control what `this` variable ends up being.
+
+Function is a special type of object and all functions in JavaScript have access to some methods and properties. `call`, `apply` and `bind` are methods available on functions. 
+
+```javascript
+var phone = {
+    model: "5s",
+    whatModel: function(){
+         var iam = "I am " + this.model;
+         return iam;
+    }
+}
+
+var logPhoneModel = function (phone1, phone2){
+    console.log(this.whatModel());
+}
+logPhoneModel();// gives this.whatModel is not a function
+```
+
+We cannot access `whatModel` function in `logPhoneModel` because `logPhoneModel` is not a method on the `phone` object.
+
+Here we can use **bind** which creates a copy and you can say what the `this` variable is.
+
+```javascript
+var phone = {
+    model: "5s",
+    price: 499,
+    whatModel: function(){
+         var iam = "I am " + this.model;
+         return iam;
+    }
+}
+
+var logPhoneModel = function (phone1, phone2){
+    console.log(this.whatModel());
+}
+var newphone = logPhoneModel.bind(phone);
+newphone();
+```
+
+# Bind
+The bind() method creates a copy of the function that it's called on and whatever object is passed to the bind method will be the what this variable points to by reference.
+
+Also arguments can be passed preceding the this value, which will be passed to the new function.
+
+```javascript
+var phone = {
+    model: "5s",
+    price: 499,
+    whatModel: function(){
+         var iam = "I am " + this.model;
+         return iam;
+    }
+}
+
+var logPhoneModel = function (phone1, phone2){
+    console.log(this.whatModel());//I am 5s
+    console.log("Args: " + phone1 + " " + phone2);//Deeksha's Phone undefined
+}
+var newphone = logPhoneModel.bind(phone, "Deeksha's Phone");
+newphone();
+```
+
+# Call
+Instead of invoking a function like `()` we can use `call` which also lets you decide what then `this` variable will be
+
