@@ -51,8 +51,48 @@ console.log(myphone);
 
 You can use constructor as normal functions and pass parameters
 
+```javascript
+function phone(version, price){
+   this.model = version;
+   this.price = price;
+}
 
+var iPhone5 = new phone("5", 499);
+console.log(iPhone5);
 
+var iPhone8 = new phone("8", 999);
+console.log(iPhone8);
+```
+
+## Function Constructors
+A normal function that is used to construct objects.
+
+The `this` variable points to a new empty object and that object is returned from the function automatically when the function finishes execution.
+
+How to set the prototype?
+
+When you use function constructor, the prototype is already set.
+
+All functions in JavaScript has prototype property pointing to an empty object and is never used. But as soon as you use the new operator to invoke your function, the prototype property is used. It's a confusing name. Prototype property on a function is not the prototype of the function which is used in inheritance.
+
+It's the prototype of any objects created if you're using the function as function constructor.
+
+```javascript
+function Phone(version, price){
+   this.model = version;
+   this.price = price;
+}
+
+Phone.prototype.whatIsTheModel = function(){
+   return "I am iPhone " + this.model.
+}
+
+var iPhone5 = new Phone("5", 499);
+console.log(iPhone5);
+
+var iPhone8 = new Phone("8", 999);
+console.log(iPhone8);
+```
 
 
 
