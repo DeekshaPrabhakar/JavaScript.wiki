@@ -23,3 +23,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [call apply bind](https://github.com/DeekshaPrabhakar/JavaScript/wiki/call-apply-bind)
 - [Prototypal-Inheritance](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Prototypal-Inheritance)
 
+
+# ES6, ES2015 or JavaScript Harmony
+- [let and const](https://github.com/DeekshaPrabhakar/JavaScript/wiki/let-and-const)
+
