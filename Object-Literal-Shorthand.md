@@ -10,7 +10,10 @@ const memory = "32GB";
 let iPhone = {
    version: version,
    price: price,
-   memory: memory
+   memory: memory,
+   iAm: function(){
+      return `I am iPhone ${this.version} with ${this.memory} memory and priced at ${this.price}`;
+   }
 }
 ```
 
@@ -23,4 +26,22 @@ const memory = "32GB";
 
 let iPhone = { version, price, memory };
 console.log(iPhone)
+```
+
+For functions the shorthand doesn't require the keyword function.
+
+```javascript
+const version = "5s";
+const price = 499;
+const memory = "32GB";
+
+let iPhone = { 
+   version, 
+   price, 
+   memory,
+   iAm(){
+      return `I am iPhone ${this.version} with ${this.memory} memory and priced at ${this.price}`;
+   } 
+};
+iPhone.iAm();
 ```
