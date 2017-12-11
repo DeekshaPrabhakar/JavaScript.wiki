@@ -40,7 +40,7 @@ const [iPhone5, , , , iPhone10] = iPhoneVersions;
 console.log(iPhone5, iPhone10); // logs 5 10
 ```
 
-For objects we use **{ }** brackets for destructuring.
+For objects we use **{ }** brackets for destructuring. You can extract only properties which you need. Property name should match variable name.
 
 ```javascript
 const iPhone = {
@@ -50,7 +50,8 @@ const iPhone = {
 }
 
 const {version,price,memory} = iPhone;
-console.log(version,price,memory);
+console.log(version,price,memory);// logs 5s 499 32GB
+console.log(version);//logs 5s
 ```
 
 
