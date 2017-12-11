@@ -27,4 +27,5 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 # ES6, ES2015 or JavaScript Harmony
 - [let and const](https://github.com/DeekshaPrabhakar/JavaScript/wiki/let-and-const)
 - [Template Literals](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Template-Literals)
+- [Destructuring](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Destructuring)
 
