@@ -28,4 +28,5 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [let and const](https://github.com/DeekshaPrabhakar/JavaScript/wiki/let-and-const)
 - [Template Literals](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Template-Literals)
 - [Destructuring](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Destructuring)
+- [Object Literal Shorthand](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Object-Literal-Shorthand)
 
