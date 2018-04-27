@@ -46,3 +46,9 @@ var arr = [1,2,3,4,5];
 var index = arr.indexOf("4");
 var removedArr = arr.splice(index,1);
 ```
+
+Reverse an array
+```javascript
+let array1 = ['one', 'two', 'three'];
+let reversed = array1.reverse(); 
+```
