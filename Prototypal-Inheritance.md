@@ -94,5 +94,6 @@ var iPhone8 = new Phone("8", 999);
 console.log(iPhone8);
 ```
 
+## Object.create
 
 
