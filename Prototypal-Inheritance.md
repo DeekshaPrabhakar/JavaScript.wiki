@@ -32,7 +32,7 @@ console.log(myphone);
 
 `new` keyword is an operator, it creates an empty object and then invokes the function. The execution context creates this variable, and using `new` will make the `this` point to that new empty object.
 
-As long as nothing is returned from the function, javascript engine assigns properties to this new empty object.
+As long as nothing is returned from the function, javascript engine assigns properties to this new empty object and returns the new object created.
 
 This below code will mess up the engine's object creation process and return an object with just greet property.
 
