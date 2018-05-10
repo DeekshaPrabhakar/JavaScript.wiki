@@ -1,4 +1,4 @@
-Welcome to my JavaScript wiki!
+Welcome to my wiki!
 
 As I'm learning concepts, I'm adding notes here to find everything in one place.
 
