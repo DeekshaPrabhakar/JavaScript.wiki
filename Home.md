@@ -34,7 +34,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [Object Literal Shorthand](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Object-Literal-Shorthand)
 - [Iteration](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Iteration)
 - [Spread Operator](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Spread-Operator)
-- [Rest parameter]()
+- [Rest parameter](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Rest-parameter)
 
 # NodeJS
 
