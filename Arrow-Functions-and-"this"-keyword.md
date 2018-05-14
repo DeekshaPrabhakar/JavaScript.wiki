@@ -9,5 +9,6 @@ In arrow functions, "this" keyword's value is dependent on where it's located in
 Case 1: A new object
 
 ```javascript
-
+const fudge = new Icecream('Chocolate');
 ```
+Here the value of "this" inside the Icecream constructor function is a new object because its called with the "new" keyword.
