@@ -1,4 +1,4 @@
-Previously we would use var which was wither scoped globally or locally to the entire function. Due to hoisting, the variables declared using var could cause issues.
+Previously we would use var which was either scoped globally or locally to the entire function. Due to hoisting, the variables declared using var could cause issues.
 
 ```javascript
 function getWeather(isCold){
