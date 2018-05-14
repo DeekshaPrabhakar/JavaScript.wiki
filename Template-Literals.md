@@ -1,4 +1,4 @@
-Previously strings were concatenated together using the string concatenation operator (+)
+Previously strings were concatenated using the string concatenation operator (+)
 
 ```javascript
 const firstName = "Steve";
@@ -6,7 +6,7 @@ const lastName = "Jobs";
 let name = firstName + " " + lastName;
 ```
 
-This works but get complicated for multi-line strings.
+This works but gets complicated for multi-line strings.
 
 ```javascript
 const firstName = "Steve";
