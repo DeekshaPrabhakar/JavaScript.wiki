@@ -21,7 +21,7 @@ let favQuote = "You can't connect the dots looking forward; you can only connect
 # Template Literals
 Are string literals which include embedded expressions.
 
-Denoted with backticks(``) instead of single or double quotes, template literals can hold placeholders represented like ${expression}.
+Denoted with backticks(``) instead of single or double quotes, template literals can hold placeholders represented as ${expression}.
 
 ```javascript
 const firstName = "Steve";
