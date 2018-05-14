@@ -114,3 +114,12 @@ iPhone 8
 iPhone X
 */
 ```
+
+Another for..of loop example
+
+```javascript
+const days = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+for(const day of days){
+    console.log(day.charAt(0).toUpperCase() + day.slice(1));
+}
+```
