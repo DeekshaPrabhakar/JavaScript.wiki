@@ -1,6 +1,7 @@
 Previously extracting data from arrays and objects was like
 
 ```javascript
+//Array
 const iPhoneVersions = [5,6,7,8,10];
 
 const iPhone5 = iPhoneVersions[0];
@@ -9,6 +10,7 @@ const iPhone7 = iPhoneVersions[2];
 const iPhone8 = iPhoneVersions[3];
 const iPhone10 = iPhoneVersions[4];
 
+//Object
 const iPhone = {
    version: '5s',
    price: 499,
