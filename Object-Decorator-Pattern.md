@@ -1,4 +1,3 @@
-# Decorator Pattern
 When a function takes an object as its input and augments that object with some properties or functionality, that function is called a decorator function or it is using a decorator pattern.
 
 ```javascript
@@ -48,4 +47,15 @@ iPhone5.greet === iPhone6.greet;//returns false
 ```
 This is waste of memory and we don't want to do it this way.
 
-But one advantage is every time a object is instantiated, a new closure scope 
+But one advantage is every time a object is instantiated, a new closure scope is created and therefore we can replace the "this" variable in the greet method with "obj" variable since it will always point to the respective obj that created it.
+```javascript
+var Phone = function(obj, version){
+   obj.version = version;
+   obj.greet = function(){
+       console.log(`Hello, I'm version ${obj.version}`);
+   }
+   return obj;
+}
+```
+
+Generally we use decorator pattern to add more functionality to an already existing object with functionality than an empty object.
