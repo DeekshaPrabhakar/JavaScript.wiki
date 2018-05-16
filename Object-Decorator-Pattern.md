@@ -58,4 +58,4 @@ var Phone = function(obj, version){
 }
 ```
 
-Generally we use decorator pattern to add more functionality to an already existing object with functionality than an empty object.
+Generally we use object decorator pattern to add more functionality to an already existing object with functionality than an empty object.
