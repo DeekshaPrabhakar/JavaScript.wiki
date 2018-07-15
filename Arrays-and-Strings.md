@@ -1,3 +1,19 @@
+```javascript
+function RunCCIArraysNStrings() {
+    // console.log(isUniqueAscii("hello"));
+    // console.log(isUniqueAscii("hwelo"));
+
+    // console.log(isUniqueBitVector("hello"));
+    // console.log(isUniqueBitVector("hwelo"));
+
+    // console.log(permutationSort("dog  ", "god  "));
+    // console.log(permutationSort("dog ", "goj "));
+
+    // console.log(permutationHash("dog  ", "god  "));
+    // console.log(permutationHash("dog ", "goj "));
+}
+```
+
 # Unique
 
 ```javascript
