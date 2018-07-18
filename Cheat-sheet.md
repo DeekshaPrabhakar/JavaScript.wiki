@@ -1,3 +1,32 @@
+<table>
+<tr>
+<th>Code</th>
+<th>Desc</th>
+</tr>
+<tr>
+<td>
+<b>arr.reverse()</b>
+</td>
+<td>Reverse an array
+</td>
+
+</tr>
+
+<tr>
+<td>
+</td>
+<td>
+</td>
+</tr>
+
+<tr>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</table>
+
 #### Reverse an array
 
 ```javascript
