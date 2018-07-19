@@ -1,4 +1,4 @@
-#Stack
+# Stack
 
 ```javascript
 function Stack() {
@@ -38,7 +38,7 @@ Stack.prototype.isEmpty = function () {
 }
 ```
 
-#Queue
+# Queue
 
 ```javascript
 function Queue() {
