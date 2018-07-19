@@ -35,8 +35,7 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 - [Iteration](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Iteration)
 - [Spread Operator](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Spread-Operator)
 - [Rest parameter](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Rest-parameter)
-
--[Arrow Functions](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Arrow-functions)
+- [Arrow Functions](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Arrow-functions)
 
 # NodeJS
 
