@@ -11,8 +11,86 @@ function RunCCIArraysNStrings() {
 
     // console.log(permutationHash("dog  ", "god  "));
     // console.log(permutationHash("dog ", "goj "));
+    //replaceSpaces("Mr John Smith    ", 13);
+
+    console.log(isPermutationOfPalindrome("Tact Coa"));
 }
 ```
+
+# Permutation Palindrome
+```javascript
+//check str is permutation of a palindrome
+// we dont need to generate all permutations here.
+//all character should appear even times or only one can be odd
+function isPermutationOfPalindrome(str) {
+    str = str.toLowerCase();
+    let charFreqTable = buildCharacterFrequency(str);
+    let foundOdd = false;
+
+    for (let count of charFreqTable) {
+        if (count % 2 == 1) {
+            if (foundOdd) {
+                return false;
+            }
+            foundOdd = true;
+        }
+    }
+    return true;
+
+}
+
+function buildCharacterFrequency(str) {
+    let table = new Array(26);
+    table.fill(0);
+    for (let i = 0; i < str.length; i++) {
+        let chCode = getCharacterNumber(str[i]);
+        if (chCode != -1) {
+            table[chCode]++;
+        }
+    }
+    return table;
+}
+
+function getCharacterNumber(c) {
+    let asciiOfa = "a".charCodeAt(0);//97
+    let asciiOfz = "z".charCodeAt(0);
+
+    let chCode = c.charCodeAt(0);//a = 97, b = 98
+    let val = chCode - asciiOfa;//a = 0, b = 1, c = 2
+
+    if (chCode >= asciiOfa && chCode <= asciiOfz) {
+        return val;
+    }
+    return -1;
+}
+```
+
+# Replace space
+```javascript
+function replaceSpaces(str, truelength) {
+    console.log(str);
+
+    let index = str.length;//%20 = 3 but space is already there
+    let i = truelength - 1;
+    let chArray = str.split('');
+    while (i >= 0) {
+        if (str[i] == ' ') {
+            chArray[index - 1] = '0';
+            chArray[index - 2] = '2';
+            chArray[index - 3] = '%';
+            index = index - 3;
+        }
+        else {
+            chArray[index - 1] = chArray[i];
+            index--;
+        }
+
+        i--;
+    }
+    console.log(chArray.join(''));
+}
+```
+
 
 # Unique
 
