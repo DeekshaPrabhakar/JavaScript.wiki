@@ -1,3 +1,91 @@
+##  judgeCircle(Easy)
+```javascript
+//"UD" - true, "LL" - false
+var judgeCircle = function (moves) {
+    //even number of left to right, Up - down
+    let map = new Map();
+    for (let move of moves) {
+        if (map.has(move)) {
+            let count = map.get(move) + 1;
+            map.set(move, count);
+        }
+        else {
+            map.set(move, 1);
+        }
+    }
+
+    let upCount = map.has("U") ? map.get("U") : 0;
+    let downCount = map.has("D") ? map.get("D") : 0;
+    let leftCount = map.has("L") ? map.get("L") : 0;
+    let rightCount = map.has("R") ? map.get("R") : 0;
+
+    return (leftCount == rightCount && upCount == downCount);
+};
+```
+
+
+## findDisappearedNumbers (Easy)
+```javascript
+var findDisappearedNumbers = function (nums) {
+    let set = new Set(nums);
+    let output = [];
+
+    for (let i = 1; i <= nums.length; i++) {
+        if (!set.has(i)) {
+            output.push(i);
+        }
+    }
+
+    return output;
+};
+```
+
+
+## islandPerimeter (Easy)
+```javascript
+var islandPerimeter = function (grid) {
+    let perimeter = 0;
+    let rows = grid.length;
+    let cols = grid[0].length;
+    for (let row = 0; row < rows; row++) {
+        for (let col = 0; col < cols; col++) {
+            if (grid[row][col] == 1) {
+                let neighbours = determineCellNeighbors(grid, row, col);
+                perimeter += 4 - neighbours;
+            }
+        }
+    }
+    return perimeter;
+};
+
+function determineCellNeighbors(grid, row, col) {
+    let count = 0;
+    let rows = grid.length;
+    let cols = grid[0].length;
+
+    //top
+    if (row - 1 >= 0 && grid[row - 1][col] == 1) {
+        count++;
+    }
+
+    //right
+    if (col + 1 < cols && grid[row][col + 1] == 1) {
+        count++;
+    }
+
+    //bottom
+    if (row + 1 < rows && grid[row + 1][col] == 1) {
+        count++;
+    }
+
+    //left
+    if (col - 1 >= 0 && grid[row][col - 1] == 1) {
+        count++;
+    }
+    return count;
+}
+```
+
 ## Anagram Mapping (Easy)
 ```javascript
 var anagramMappings = function (A, B) {
