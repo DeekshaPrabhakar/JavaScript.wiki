@@ -1,3 +1,142 @@
+## BSTIterator (Medium)
+```javascript
+var BSTIterator = function (root) {
+    this.queue = new Queue();
+
+    let tempStack = new Stack();
+
+    let curr = root;
+
+    while (curr != null || !tempStack.isEmpty()) {
+        if (curr != null) {
+            tempStack.push(curr);
+            curr = curr.left;
+        }
+        else {
+            curr = tempStack.pop();
+            this.queue.add(curr.val);
+            curr = curr.right;
+        }
+    }
+};
+
+
+BSTIterator.prototype.hasNext = function () {
+    return !this.queue.isEmpty();
+};
+
+BSTIterator.prototype.next = function () {
+    return this.queue.remove();
+};
+
+function TreeNode(val) {
+    this.val = val;
+    this.left = this.right = null;
+}
+
+function Stack() {
+    this.top = null;
+}
+
+function StackNode(data){
+    this.data = data;
+    this.next = null;
+}
+
+Stack.prototype.push = function (item) {
+    let t = new StackNode(item);
+    t.next = this.top;
+    this.top = t;
+}
+
+Stack.prototype.pop = function () {
+    if (this.top == null) {
+        throw Error("Pop Failed. Stack is empty");
+    }
+    
+    let item = this.top.data;
+    this.top = this.top.next;
+    return item;
+}
+
+Stack.prototype.peek = function () {
+    if (this.top == null) {
+        throw Error("Peek Failed. Stack is empty");
+    }
+    return this.top.data;
+}
+
+Stack.prototype.isEmpty = function () {
+    return this.top === null;
+}
+
+
+function Queue() {
+    this.first = null;
+    this.last = null;
+}
+
+function QueueNode(data){
+    this.data = data;
+    this.next = null;
+}
+
+Queue.prototype.add = function (item) {
+    let t = new QueueNode(item);
+    if(this.last != null){
+        this.last.next = t;
+    }
+    this.last = t;
+
+    if(this.first == null){
+        this.first = this.last;
+    }
+}
+
+Queue.prototype.remove = function () {
+    if (this.first == null) {
+        throw Error("Remove Failed. Queue is empty");
+    }
+    
+    let data = this.first.data;
+    this.first = this.first.next;
+    if(this.first == null){
+        this.last = null;
+    }
+    return data;
+}
+
+Queue.prototype.peek = function () {
+    if (this.first == null) {
+        throw Error("Peek Failed. Queue is empty");
+    }
+    return this.first.data;
+}
+
+Queue.prototype.isEmpty = function () {
+    return this.first === null;
+}
+```
+
+##  dailyTemperatures(Medium)
+```javascript
+
+var dailyTemperatures = function (temperatures) {
+    let output = [];
+    for (let i = 0; i < temperatures.length; i++) {
+        let temperature = temperatures[i];
+        let nextWarmerIndex = findNextWarmIndex(temperatures, i + 1, temperature);
+        if (nextWarmerIndex == -1) {
+            output.push(0);
+        }
+        else {
+            output.push(nextWarmerIndex - i);
+        }
+    }
+    return output;
+};
+```
+
 ##  judgeCircle(Easy)
 ```javascript
 //"UD" - true, "LL" - false
