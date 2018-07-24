@@ -6,6 +6,11 @@ function Node(val) {
     this.adjacent = [];
 }
 
+function TreeNode(val) {
+    this.val = val;
+    this.left = null;
+    this.right = null;
+}
 
 function visit(node) {
     console.log(node.val);
@@ -111,6 +116,28 @@ function routeBetween(start, end) {
 ```
 
 
+# Minimal BST from sorted array
+```javascript
+function createMinimalBST(arr){
+    return createMinimalBSTHelper(arr, 0, arr.length -1);
+}
+
+
+function createMinimalBSTHelper(arr, start, end){
+
+    if(end < start){
+        return null;
+    }
+
+    let mid = (start + end) /2;
+    let node = new TreeNode(arr[mid]);
+
+    node.left = createMinimalBSTHelper(arr, start , mid - 1);
+    node.right = createMinimalBSTHelper(arr, mid+1, end);
+    return node;
+}
+
+```
 
 ```javascript
 
