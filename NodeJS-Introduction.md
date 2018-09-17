@@ -20,8 +20,14 @@ Machine code is not easy to understand hence there are abstractions added and we
 
 When we write programs using NodeJS we write in JavaScript but Node itself is written in C++. And V8 the javascript engine is also written in C++.
 
+ECMAScript is a standard JavaScript is based on. 
+
 # V8: The JavaScript Engine 
-is a JavaScript engine that converts JavaScript to machine code and is written in C++. JavaScript engine follows the ECMAScript standard on how the language works and what features it should have.
+is a JavaScript engine that converts JavaScript to machine code and is written in C++. JavaScript engine follows the ECMAScript standard on how the language works and what features it should have. V8 sits at the core of NodeJS.
+
+V8 is Google's [open source JavaScript engine](https://github.com/v8/v8/wiki)
+
+V8 can run standalone or embedded in any C++ program. This is how Node has embedded V8. Since Node is another C++ program embedding V8, along with V8 features, I can add my own features too.
 
 **Modules** is a reusable block of code, whose existence doesn't affect other code.
 
