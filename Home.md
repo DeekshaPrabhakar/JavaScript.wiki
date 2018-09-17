@@ -28,13 +28,10 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 
 ## ES6, ES2015 or JavaScript Harmony
 
-- [let and const](https://github.com/DeekshaPrabhakar/JavaScript/wiki/let-and-const)
-- [Template Literals](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Template-Literals)
-- [Destructuring](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Destructuring)
+- [let, const and Template Literals](https://github.com/DeekshaPrabhakar/JavaScript/wiki/let-const-and-template-literals)
+- [Destructuring, Rest parameter and Spread Operator](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Destructuring,-Spread-and-Rest)
 - [Object Literal Shorthand](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Object-Literal-Shorthand)
 - [Iteration](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Iteration)
-- [Spread Operator](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Spread-Operator)
-- [Rest parameter](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Rest-parameter)
 - [Arrow Functions](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Arrow-functions)
 
 # NodeJS
