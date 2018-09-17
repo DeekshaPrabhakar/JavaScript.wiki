@@ -56,4 +56,35 @@ console.log(version,price,memory);// logs 5s 499 32GB
 console.log(version);//logs 5s
 ```
 
+# Spread Operator
+gives ability to spread or expand iterable objects into multiple elements. It's written as three consecutive dots.
 
+```javascript
+const arr = [1,2,3];
+console.log(...arr);//would print 1 2 3
+```
+
+## Combining arrays with concat operator
+
+```javascript
+const iOSBefore = [4, 5, 6, 7];
+const iOSAfter = [8, 9, 10, 11];
+const iOSVersions = iOSBefore.concat(iOSAfter);
+```
+
+Using the spread operator we can do
+
+```javascript
+const iOSBefore = [4, 5, 6, 7];
+const iOSAfter = [8, 9, 10, 11];
+const iOSVersions = [...iOSBefore, ...iOSAfter];
+```
+# Rest parameter
+
+is used to bundle back elements into an array.
+
+```javascript
+const items = [ "iPad", "Macbook Pro", "iPhone 5", "iPhone SE", "iPhone 6", "iPhone 7", "iPhone 8", "iPhone X"];
+const [tablet, laptop, ...cellPhones] = items;
+console.log(cellPhones);// will log ["iPhone 5", "iPhone SE", "iPhone 6", "iPhone 7", "iPhone 8", "iPhone X"]
+```
