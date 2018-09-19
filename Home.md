@@ -38,3 +38,4 @@ As I'm learning concepts, I'm adding notes here to find everything in one place.
 
 ## Basic
 - [Introduction](https://github.com/DeekshaPrabhakar/JavaScript/wiki/NodeJS-Introduction)
+- [The Node Core](https://github.com/DeekshaPrabhakar/JavaScript/wiki/The-Node-Core)
