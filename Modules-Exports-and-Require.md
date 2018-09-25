@@ -10,5 +10,9 @@ NodeJS implements CommonJS modules.
 
 An agreed upon standard for how code modules should be structured.
 
-# 
+[First Class Functions and Function Expressions](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Functions)
+
+# Build a module
+
+
 
