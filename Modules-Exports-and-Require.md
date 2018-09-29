@@ -14,5 +14,20 @@ An agreed upon standard for how code modules should be structured.
 
 # Build a module
 
+```node
+//greet.js
+function greet() {
+    console.log("hello");
+}
 
+module.exports = greet;
+
+//app.js
+var greet = require('./greet')
+greet()
+```
+
+require is a function that takes an argument which can be file path or module name.
+
+[Objects](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Objects)
 
