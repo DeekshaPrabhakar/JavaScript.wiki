@@ -30,4 +30,13 @@ greet()
 require is a function that takes an argument which can be file path or module name.
 
 [Objects](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Objects)
+[Prototypal Inheritance](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Prototypal-Inheritance)
+[immediately-invoked-function-expression](https://github.com/DeekshaPrabhakar/JavaScript/wiki/Functions#immediately-invoked-function-expression-iife)
 
+## module.exports and require
+
+require is a function that you pass a path to.
+
+Module.exports is what the require function returns.
+
+And, this works because your code is actually wrapped in a function, a function expression, that is given these things as function parameters.
