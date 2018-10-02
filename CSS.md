@@ -21,7 +21,7 @@ Occurs when a CSS transition has completed.
 document.getElementById("divID").addEventListener("transitionend", myFunction);
 ```
 
-## CSS Transitions
+## Transitions
 change property values smoothly (from one value to another) over a given duration.
 
 The transition effect starts when the specified property changes
@@ -67,3 +67,5 @@ div {
     transition: width 2s, height 2s, transform 2s;
 }
 ```
+
+## Transforms
