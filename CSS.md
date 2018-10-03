@@ -69,3 +69,79 @@ div {
 ```
 
 ## Transforms
+A transformation is an effect that lets an element change shape, size and position. CSS supports 2D and 3D transformations.
+
+CSS transforms allows to 
+- translate(move according to (x,y) params, 
+- rotate, 
+- scale and 
+- skew (an oblique angle) elements
+
+## transform Property
+applies a 2D or 3D transformation to an element. This property allows you to rotate, scale, move, skew, etc., elements.
+
+### translate
+moves an element from its current position (according to the parameters given for the X-axis and the Y-axis).
+```css
+div {
+    transform: translate(50px, 100px);
+}
+```
+moves the element 50 pixels to the right, and 100 pixels down from its current position
+
+### rotate
+rotates an element clockwise or counter-clockwise according to a given degree.
+```css
+div {
+    transform: rotate(20deg);
+}
+```
+rotates the element counter-clockwise with 20 degrees
+
+### scale
+increases or decreases the size of an element (according to the parameters given for the width and height)
+```css
+div {
+    transform: scale(2, 3);
+}
+```
+increases the element to be two times of its original width, and three times of its original height.
+
+### skewX
+skews an element along the X-axis by the given angle
+```css
+div {
+    transform: skewX(20deg);
+}
+```
+skews the element 20 degrees along the X-axis.
+
+
+### skewY
+skews an element along the Y-axis by the given angle
+```css
+div {
+    transform: skewY(20deg);
+}
+```
+skews the element 20 degrees along the Y-axis.
+
+### skew
+skews an element along the X and Y-axis by the given angles.
+```css
+div {
+    transform: skew(20deg, 10deg);
+}
+```
+skews the element 20 degrees along the X-axis, and 10 degrees along the Y-axis.
+
+### matrix
+method combines all the 2D transform methods into one. The take six parameters, containing mathematical functions, which allows you to rotate, scale, move (translate), and skew elements. The parameters are: matrix(scaleX(),skewY(),skewX(),scaleY(),translateX(),translateY())
+```css
+div {
+    transform: matrix(1, -0.3, 0, 1, 0, 0);
+}
+```
+
+## transform-origin Property
+allows you to change the position of transformed elements. 2D transformations can change the x- and y-axis of an element. 3D transformations can also change the z-axis of an element.This property must be used together with the transform property. Default value is 50% 50% 0.
