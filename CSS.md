@@ -145,3 +145,35 @@ div {
 
 ## transform-origin Property
 allows you to change the position of transformed elements. 2D transformations can change the x- and y-axis of an element. 3D transformations can also change the z-axis of an element.This property must be used together with the transform property. Default value is 50% 50% 0.
+
+
+## CSS variables & update using JS
+
+### The var() Function
+Variables in CSS should be declared within a CSS selector that defines its scope. For a global scope you can use either the :root or the body selector.
+
+The variable name must begin with two dashes (--) and is case sensitive!
+
+The syntax of the var() function is as follows:
+
+var(custom-name, value)
+
+```css
+:root {
+    --main-bg-color: coral; 
+}
+
+#div1 {
+    background-color: var(--main-bg-color); 
+}
+
+#div2 {
+    background-color: var(--main-bg-color);
+}
+```
+
+#### update using JS
+
+```javascript
+
+```
